@@ -9,5 +9,5 @@ Free instruments and tools for people who make music, on Windows, Mac and Linux.
 Everything is free. Updates ship automatically: merge, build, release.
 
 **Download:** https://swtdr34mz-afk.github.io  
-**Discord** (bugs, ideas, show your sounds): https://discord.gg/38wPnGZb7  
+**Discord** (bugs - show your sounds): https://discord.gg/38wPnGZb7  
 **Support:** https://ko-fi.com/swtdr34mz
